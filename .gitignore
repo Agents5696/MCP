@@ -1,2 +1,4 @@
 /__pycache__
 /myvenv
+/app/database/models.py
+/app/database/db.py
