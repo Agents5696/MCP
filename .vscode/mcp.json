@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "inventory-mcp": {
+      "command": "C:\\Users\\Nexgits\\Desktop\\Inventory\\myvenv\\Scripts\\python.exe",
+      "args": ["-m", "app.main"]
+    }
+  }
+}

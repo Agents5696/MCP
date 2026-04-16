@@ -17,6 +17,6 @@ def register_tools(mcp):
     def update_stock(product_name: str, quantity: int):
         return service.update_stock(product_name, quantity)
 
-    # @mcp.tool()
-    # def supplier_lookup(product_name: str):
-    #     return service.supplier_lookup(product_name)
+    @mcp.tool()
+    def add_product(sku: str, product_name: str, stock: int, supplier: str, warehouse: str):
+        return service.add_product(sku, product_name, stock, supplier, warehouse)
