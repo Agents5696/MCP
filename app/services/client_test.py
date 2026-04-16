@@ -18,7 +18,7 @@ async def main():
 
             result = await session.call_tool(
                 "get_stock",
-                {"product_name": "Dell Laptop"}
+                {"product_name": "Samsung SSD"}
             )
 
             print("Get Stock response:", result)
@@ -32,17 +32,17 @@ async def main():
 
             result = await session.call_tool(
                 "update_stock",
-                {"product_name": "Dell Laptop", "quantity": 5}
+                {"product_name": "Dell Laptop", "quantity": 100}
             )
 
             print("Update Stock response:", result)
 
-            result = await session.call_tool(
-                "supplier_lookup",
-                {"product_name": "Dell Laptop"}
-            )
+            # result = await session.call_tool(
+            #     "supplier_lookup",
+            #     {"product_name": "Dell Laptop"}
+            # )
 
-            print("Supplier Lookup response:", result)
+            # print("Supplier Lookup response:", result)
 
 
 asyncio.run(main())
